@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introducción a los Sistemas de Cómputo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo" id="nav-logo">Sistemas de Cómputo</div>
+  <ul class="nav-links">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#intro">Introducción</a></li>
+    <li><a href="#temas">Temas</a></li>
+    <li><a href="#videos">Videos</a></li>
+    <li><a href="#integrantes">Integrantes</a></li>
+  </ul>
+</nav>
+
+<section id="inicio">
+  <h1 data-editable="inicio-titulo">Introducción a los Sistemas de Cómputo</h1>
+  <p data-editable="inicio-subtitulo">Universidad Mariano Gálvez de Guatemala</p>
+  <p class="sub" data-editable="inicio-semestre">Semestre 2026 — Proyecto Final</p>
+</section>
+
+<section id="intro">
+  <h2 data-editable="intro-titulo">¿De qué trata este proyecto?</h2>
+  <p data-editable="intro-texto">
+    En este proyecto presentamos los temas más importantes que vimos durante el semestre en el curso de Introducción a los Sistemas de Cómputo. Aquí encontrarás información sobre cómo funcionan las computadoras, sus partes, cómo se conectan en red y cómo se hacen páginas web.
+  </p>
+</section>
+
+<section id="temas">
+
+  <div id="indice-temas">
+    <div class="indice-fondo"></div>
+    <div class="indice-contenido">
+      <p class="indice-etiqueta">Contenido del semestre</p>
+      <h2 class="indice-titulo">Temas del Semestre</h2>
+      <p class="indice-sub">Haz clic en cualquier tema para ir directamente a él</p>
+      <div class="indice-grid">
+        <a href="#tema1" class="indice-card">
+          <span class="indice-num">01</span>
+          <span class="indice-icono">🖥️</span>
+          <span class="indice-nombre">Historia de la Computadora</span>
+          <span class="indice-flecha">→</span>
+        </a>
+        <a href="#tema2" class="indice-card">
+          <span class="indice-num">02</span>
+          <span class="indice-icono">⚙️</span>
+          <span class="indice-nombre">Arquitectura de la Computadora</span>
+          <span class="indice-flecha">→</span>
+        </a>
+        <a href="#tema3" class="indice-card">
+          <span class="indice-num">03</span>
+          <span class="indice-icono">💾</span>
+          <span class="indice-nombre">Hardware y Software</span>
+          <span class="indice-flecha">→</span>
+        </a>
+        <a href="#tema4" class="indice-card">
+          <span class="indice-num">04</span>
+          <span class="indice-icono">🌐</span>
+          <span class="indice-nombre">Protocolos de Red y Seguridad LAN</span>
+          <span class="indice-flecha">→</span>
+        </a>
+        <a href="#tema5" class="indice-card">
+          <span class="indice-num">05</span>
+          <span class="indice-icono">📄</span>
+          <span class="indice-nombre">Desarrollo de Páginas Web</span>
+          <span class="indice-flecha">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="tema1" class="tema-bloque" style="background:#fff;">
+    <div class="tema-texto curva-derecha">
+      <h3 data-editable="tema1-titulo">Historia de la Computadora</h3>
+      <p data-editable="tema1-texto">Las computadoras no siempre fueron como las conocemos hoy. Todo empezó con máquinas gigantes que ocupaban cuartos enteros y solo podían hacer operaciones simples. Con el tiempo fueron haciéndose más pequeñas y poderosas.</p>
+      <ul data-editable="tema1-lista">
+        <li>Primera generación: válvulas de vacío (1940s)</li>
+        <li>Segunda generación: transistores (1950s)</li>
+        <li>Tercera generación: circuitos integrados (1960s)</li>
+        <li>Cuarta generación: microprocesadores (1970s–hoy)</li>
+      </ul>
+    </div>
+    <div class="tema-imagen" data-img-id="tema1-img">
+      <button class="img-overlay-btn" onclick="triggerImgUpload('tema1-img')">📷 Cambiar imagen</button>
+      <div class="placeholder">🖥️</div>
+    </div>
+  </div>
+
+  <div id="tema2" class="tema-bloque" style="flex-direction:row-reverse; background:#f7f9ff;">
+    <div class="tema-texto curva-izquierda" style="background:#f7f9ff;">
+      <h3 data-editable="tema2-titulo">Arquitectura de la Computadora</h3>
+      <p data-editable="tema2-texto">La arquitectura es la forma en que están organizadas todas las partes de una computadora para que trabajen juntas. Incluye el procesador, la memoria y los dispositivos de entrada y salida.</p>
+      <ul data-editable="tema2-lista">
+        <li>CPU: el "cerebro" de la computadora</li>
+        <li>Memoria RAM: guarda datos temporalmente</li>
+        <li>Buses: canales por donde viaja la información</li>
+        <li>Unidad de control y unidad aritmética</li>
+      </ul>
+    </div>
+    <div class="tema-imagen" data-img-id="tema2-img">
+      <button class="img-overlay-btn" onclick="triggerImgUpload('tema2-img')">📷 Cambiar imagen</button>
+      <div class="placeholder">⚙️</div>
+    </div>
+  </div>
+
+  <div id="tema3" class="tema-bloque" style="background:#fff;">
+    <div class="tema-texto curva-derecha">
+      <h3 data-editable="tema3-titulo">Hardware y Software</h3>
+      <p data-editable="tema3-texto">El hardware son todas las partes físicas de la computadora, lo que puedes tocar. El software son los programas e instrucciones que le dicen al hardware qué hacer. Los dos necesitan trabajar juntos.</p>
+      <ul data-editable="tema3-lista">
+        <li>Hardware: monitor, teclado, disco duro, RAM</li>
+        <li>Software de sistema: el sistema operativo</li>
+        <li>Software de aplicación: Word, Chrome, juegos</li>
+        <li>Drivers: conectan el hardware con el sistema</li>
+      </ul>
+    </div>
+    <div class="tema-imagen" data-img-id="tema3-img">
+      <button class="img-overlay-btn" onclick="triggerImgUpload('tema3-img')">📷 Cambiar imagen</button>
+      <div class="placeholder">💾</div>
+    </div>
+  </div>
+
+  <div id="tema4" class="tema-bloque" style="flex-direction:row-reverse; background:#f7f9ff;">
+    <div class="tema-texto curva-izquierda" style="background:#f7f9ff;">
+      <h3 data-editable="tema4-titulo">Protocolos de Red y Seguridad LAN</h3>
+      <p data-editable="tema4-texto">Una red LAN conecta computadoras en un mismo lugar, como una oficina o un salón de clases. Los protocolos son las reglas que siguen para enviarse información entre sí de manera ordenada y segura.</p>
+      <ul data-editable="tema4-lista">
+        <li>TCP/IP: el protocolo más usado en internet</li>
+        <li>Ethernet: conexión física por cable</li>
+        <li>Firewall: protege la red de amenazas</li>
+        <li>VPN: conexión segura desde fuera de la red</li>
+      </ul>
+    </div>
+    <div class="tema-imagen" data-img-id="tema4-img">
+      <button class="img-overlay-btn" onclick="triggerImgUpload('tema4-img')">📷 Cambiar imagen</button>
+      <div class="placeholder">🌐</div>
+    </div>
+  </div>
+
+  <div id="tema5" class="tema-bloque" style="background:#fff;">
+    <div class="tema-texto curva-derecha">
+      <h3 data-editable="tema5-titulo">Desarrollo de Páginas Web</h3>
+      <p data-editable="tema5-texto">Las páginas web se crean con lenguajes especiales. HTML le da la estructura, CSS el diseño y los colores, y JavaScript hace que todo se mueva e interactúe con el usuario.</p>
+      <ul data-editable="tema5-lista">
+        <li>HTML: la base de toda página web</li>
+        <li>CSS: los estilos, colores y diseño visual</li>
+        <li>JavaScript: funciones e interactividad</li>
+        <li>Hosting: servidor donde se publica la página</li>
+      </ul>
+    </div>
+    <div class="tema-imagen" data-img-id="tema5-img">
+      <button class="img-overlay-btn" onclick="triggerImgUpload('tema5-img')">📷 Cambiar imagen</button>
+      <div class="placeholder">📄</div>
+    </div>
+  </div>
+</section>
+
+<section id="videos">
+  <h2 data-editable="videos-titulo">Videos de Apoyo</h2>
+  <div class="videos-grid">
+    <div class="video-card">
+      <h4 data-editable="vid1-titulo">Historia de la Computadora</h4>
+      <iframe src="https://www.youtube.com/embed/CceohBvGBAM" allowfullscreen></iframe>
+    </div>
+    <div class="video-card">
+      <h4 data-editable="vid2-titulo">¿Cómo funciona una CPU?</h4>
+      <iframe src="https://www.youtube.com/embed/AkFi90lZmXA" allowfullscreen></iframe>
+    </div>
+    <div class="video-card">
+      <h4 data-editable="vid3-titulo">¿Qué es HTML y CSS?</h4>
+      <iframe src="https://www.youtube.com/embed/rbuYtrNUxg4" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="integrantes">
+  <h2 data-editable="int-titulo">Integrantes del Grupo</h2>
+  <div class="integrantes-grid" id="integrantes-grid">
+    <div class="integrante-card">
+      <div class="nombre" data-editable="int1-nombre">Nombre del Integrante 1</div>
+      <div class="carne" data-editable="int1-carne">Carné: 0000-00-0000</div>
+    </div>
+    <div class="integrante-card">
+      <div class="nombre" data-editable="int2-nombre">Nombre del Integrante 2</div>
+      <div class="carne" data-editable="int2-carne">Carné: 0000-00-0000</div>
+    </div>
+    <div class="integrante-card">
+      <div class="nombre" data-editable="int3-nombre">Nombre del Integrante 3</div>
+      <div class="carne" data-editable="int3-carne">Carné: 0000-00-0000</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span data-editable="footer-texto">Universidad Mariano Gálvez — Introducción a los Sistemas de Cómputo — 2026</span>
+</footer>
+
+<div id="editor-panel">
+  <div class="editor-header" id="editor-drag-handle">
+    <span>Editor de Página</span>
+    <div style="display:flex;gap:8px;align-items:center;">
+      <button onclick="guardarPagina()" title="Guardar y descargar HTML" style="background:#22c55e;border:none;color:#fff;font-size:0.78rem;font-weight:700;padding:4px 10px;border-radius:6px;cursor:pointer;">💾 Guardar</button>
+      <button onclick="cerrarEditor()" title="Cerrar">✕</button>
+    </div>
+  </div>
+  <div id="editor-body">
+  <div class="editor-tabs">
+    <button class="editor-tab active" onclick="mostrarTab('tab-texto')">📝 Texto</button>
+    <button class="editor-tab" onclick="mostrarTab('tab-imagenes')">🖼️ Imágenes</button>
+    <button class="editor-tab" onclick="mostrarTab('tab-diseno')">🎨 Diseño</button>
+    <button class="editor-tab" onclick="mostrarTab('tab-secciones')">📐 Secciones</button>
+  </div>
+
+  <div id="tab-texto" class="editor-section active">
+    <p class="editor-hint">Haz clic en cualquier texto de la página para editarlo directamente. O usa los campos de abajo.</p>
+
+    <label>Título principal (Hero)</label>
+    <input type="text" id="ed-inicio-titulo" oninput="actualizarTexto('inicio-titulo', this.value)" placeholder="Introducción a los Sistemas...">
+
+    <label>Subtítulo (Universidad)</label>
+    <input type="text" id="ed-inicio-sub" oninput="actualizarTexto('inicio-subtitulo', this.value)" placeholder="Universidad Mariano Gálvez...">
+
+    <label>Semestre / fecha</label>
+    <input type="text" id="ed-inicio-sem" oninput="actualizarTexto('inicio-semestre', this.value)" placeholder="Semestre 2026...">
+
+    <label>Título de introducción</label>
+    <input type="text" id="ed-intro-tit" oninput="actualizarTexto('intro-titulo', this.value)">
+
+    <label>Texto de introducción</label>
+    <textarea id="ed-intro-txt" oninput="actualizarTexto('intro-texto', this.value)"></textarea>
+
+    <label>Texto del footer</label>
+    <input type="text" id="ed-footer" oninput="actualizarTexto('footer-texto', this.value)">
+
+    <button class="editor-btn" onclick="sincronizarCampos()">↺ Refrescar campos</button>
+  </div>
+
+  <div id="tab-imagenes" class="editor-section">
+    <p class="editor-hint">Pega el link de una imagen y presiona "Agregar". Puedes poner varias imágenes en cada tema. Las imágenes se guardan automáticamente.</p>
+
+    <div id="img-tema-selector" style="margin-bottom:8px;">
+      <label>Tema donde agregar la imagen</label>
+      <select id="img-tema-select" style="width:100%;background:#0f172a;border:1px solid #334155;border-radius:6px;color:#e2e8f0;padding:8px;font-size:0.85rem;">
+        <option value="tema1-img">Tema 1 — Historia de la Computadora</option>
+        <option value="tema2-img">Tema 2 — Arquitectura</option>
+        <option value="tema3-img">Tema 3 — Hardware y Software</option>
+        <option value="tema4-img">Tema 4 — Protocolos de Red</option>
+        <option value="tema5-img">Tema 5 — Desarrollo Web</option>
+      </select>
+    </div>
+
+    <label>Link (URL) de la imagen</label>
+    <input type="text" id="img-link-input" placeholder="https://ejemplo.com/imagen.jpg">
+    <button class="editor-btn" onclick="agregarImagenPorLink()">➕ Agregar imagen</button>
+
+    <div id="img-link-error" style="color:#f87171;font-size:0.78rem;margin-top:6px;display:none;">⚠️ No se pudo cargar la imagen. Verifica el link.</div>
+
+    <div style="margin-top:18px; border-top:1px solid #334155; padding-top:12px;">
+      <p style="font-size:0.78rem;color:#94a3b8;margin-bottom:8px;">Imágenes actuales por tema:</p>
+      <div id="img-preview-lista"></div>
+    </div>
+  </div>
+
+  <div id="tab-diseno" class="editor-section">
+    <label>Color de barra y acentos</label>
+    <input type="color" id="color-principal" value="#1a56db" onchange="cambiarColorPrincipal(this.value)">
+
+    <label>Color de fondo de la página</label>
+    <input type="color" id="color-fondo" value="#ffffff" onchange="document.body.style.background = this.value">
+
+    <label>Color de textos de título</label>
+    <input type="color" id="color-titulo" value="#222222" onchange="cambiarColorTitulos(this.value)">
+
+    <label>Tamaño del texto base</label>
+    <input type="range" id="font-size" min="12" max="22" value="16" oninput="document.body.style.fontSize = this.value + 'px'">
+    <span id="font-size-label" style="font-size:0.78rem; color:#94a3b8;">16px</span>
+
+    <label>Tipo de fuente</label>
+    <select onchange="document.body.style.fontFamily = this.value">
+      <option value="'Open Sans', sans-serif">Open Sans (predeterminada)</option>
+      <option value="'Georgia', serif">Georgia</option>
+      <option value="'Trebuchet MS', sans-serif">Trebuchet MS</option>
+      <option value="'Courier New', monospace">Courier New</option>
+      <option value="'Arial', sans-serif">Arial</option>
+    </select>
+
+    <label>Opacidad de la curva separadora</label>
+    <input type="range" id="curva-opacity" min="0" max="100" value="100"
+      oninput="document.querySelectorAll('.curva-derecha::after,.curva-izquierda::after').forEach(e=>e.style.opacity=this.value/100)">
+
+    <button class="editor-btn danger" style="margin-top:20px" onclick="resetearDiseno()">↺ Restablecer diseño</button>
+  </div>
+
+  <div id="tab-secciones" class="editor-section">
+    <p class="editor-hint">Ajusta el ancho y alto de las secciones principales.</p>
+
+    <label>Alto del Hero (px)</label>
+    <input type="range" min="200" max="700" value="340" oninput="ajustarAlto('#inicio', this.value + 'px')">
+
+    <label>Padding de la sección Intro</label>
+    <input type="range" min="0" max="120" value="60" oninput="document.querySelector('#intro').style.marginTop = this.value + 'px'">
+
+    <label>Alto de cada bloque de tema (vh = % de pantalla)</label>
+    <input type="range" min="40" max="100" value="100" oninput="document.querySelectorAll('.tema-bloque').forEach(b=>b.style.height=this.value+'vh')">
+
+    <label>Mostrar / ocultar sección Videos</label>
+    <select onchange="toggleSeccion('#videos', this.value)">
+      <option value="block">Visible</option>
+      <option value="none">Ocultar</option>
+    </select>
+
+    <label>Mostrar / ocultar sección Integrantes</label>
+    <select onchange="toggleSeccion('#integrantes', this.value)">
+      <option value="block">Visible</option>
+      <option value="none">Ocultar</option>
+    </select>
+
+    <label>Agregar integrante</label>
+    <input type="text" id="nuevo-nombre" placeholder="Nombre completo">
+    <input type="text" id="nuevo-carne" placeholder="Carné" style="margin-top:6px">
+    <button class="editor-btn" onclick="agregarIntegrante()">+ Agregar integrante</button>
+  </div>
+  </div>
+  <div id="editor-resize-handle"></div>
+</div>
+
+<div id="editor-toggle-hint">✏️ Modo editor activo</div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
